@@ -1,0 +1,24 @@
+{
+  "device": "SA8775P ADP",
+  "fp32_cpu": {
+    "latency_ms": 0.258,
+    "peak_memory_mb": 91.83,
+    "layers_per_compute_unit": {
+      "CPU": 12
+    },
+    "url": "https://workbench.aihub.qualcomm.com/jobs/jgnqqx4qg/"
+  },
+  "int8_npu_onnx_qnn_ep": {
+    "latency_ms": 0.231,
+    "peak_memory_mb": 100.25,
+    "layers_per_compute_unit": {
+      "CPU": 2,
+      "NPU": 16
+    },
+    "url": "https://workbench.aihub.qualcomm.com/jobs/jprdd9r7g/"
+  },
+  "int8_npu_qnn_dlc": {
+    "failed": "Model mnjxxo939's producer failed.",
+    "url": "https://workbench.aihub.qualcomm.com/jobs/jpy22nllg/"
+  }
+}

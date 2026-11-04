@@ -1,0 +1,281 @@
+{
+  "execution_summary": {
+    "estimated_inference_time": 231,
+    "estimated_inference_peak_memory": 105123840,
+    "first_load_time": 1008530,
+    "first_load_peak_memory": 102023168,
+    "warm_load_time": 638263,
+    "warm_load_peak_memory": 95330304,
+    "compile_time": 0,
+    "compile_peak_memory": 0,
+    "compile_memory_increase_range": [
+      0,
+      0
+    ],
+    "compile_memory_peak_range": [
+      0,
+      0
+    ],
+    "first_load_memory_increase_range": [
+      0,
+      3821840
+    ],
+    "first_load_memory_peak_range": [
+      3784704,
+      9724048
+    ],
+    "warm_load_memory_increase_range": [
+      0,
+      1847664
+    ],
+    "warm_load_memory_peak_range": [
+      905216,
+      25756448
+    ],
+    "inference_memory_increase_range": [
+      0,
+      68384
+    ],
+    "inference_memory_peak_range": [
+      0,
+      23340656
+    ],
+    "all_compile_times": [],
+    "all_first_load_times": [
+      1008530
+    ],
+    "all_warm_load_times": [
+      638263
+    ],
+    "all_inference_times": [
+      2405,
+      375,
+      325,
+      291,
+      261,
+      274,
+      263,
+      274,
+      273,
+      271,
+      361,
+      440,
+      296,
+      261,
+      277,
+      281,
+      278,
+      269,
+      260,
+      282,
+      269,
+      266,
+      276,
+      270,
+      260,
+      267,
+      265,
+      266,
+      262,
+      264,
+      268,
+      265,
+      280,
+      273,
+      282,
+      254,
+      256,
+      254,
+      255,
+      266,
+      256,
+      258,
+      308,
+      308,
+      398,
+      380,
+      312,
+      280,
+      338,
+      359,
+      287,
+      283,
+      265,
+      272,
+      313,
+      271,
+      278,
+      231,
+      350,
+      289,
+      263,
+      275,
+      494,
+      280,
+      311,
+      268,
+      244,
+      253,
+      245,
+      250,
+      255,
+      340,
+      288,
+      389,
+      264,
+      245,
+      257,
+      250,
+      251,
+      252,
+      250,
+      254,
+      251,
+      253,
+      258,
+      250,
+      313,
+      296,
+      305,
+      306,
+      308,
+      312,
+      291,
+      266,
+      302,
+      297,
+      261,
+      254,
+      271,
+      236
+    ]
+  },
+  "execution_detail": [
+    {
+      "name": "input_QuantizeLinear",
+      "type": "QuantizeLinear",
+      "compute_unit": "CPU",
+      "execution_time": 21,
+      "execution_cycles": 0
+    },
+    {
+      "name": "Input",
+      "type": "Input",
+      "compute_unit": "NPU",
+      "execution_time": 1,
+      "execution_cycles": 691
+    },
+    {
+      "name": "Transpose",
+      "type": "Transpose",
+      "compute_unit": "NPU",
+      "execution_time": 4,
+      "execution_cycles": 4769
+    },
+    {
+      "name": "node_Conv",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 2,
+      "execution_cycles": 1878
+    },
+    {
+      "name": "node_Conv",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 1,
+      "execution_cycles": 1200
+    },
+    {
+      "name": "node_max_pool2d",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 10,
+      "execution_cycles": 11147
+    },
+    {
+      "name": "node_Conv",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 1,
+      "execution_cycles": 741
+    },
+    {
+      "name": "node_Conv",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 1,
+      "execution_cycles": 1036
+    },
+    {
+      "name": "node_max_pool2d",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 431
+    },
+    {
+      "name": "node_Conv",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 557
+    },
+    {
+      "name": "node_Conv",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 1,
+      "execution_cycles": 592
+    },
+    {
+      "name": "node_max_pool2d",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 539
+    },
+    {
+      "name": "Transpose",
+      "type": "Transpose",
+      "compute_unit": "NPU",
+      "execution_time": 3,
+      "execution_cycles": 3176
+    },
+    {
+      "name": "node_Reshape",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 2,
+      "execution_cycles": 2895
+    },
+    {
+      "name": "node_linear",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 1,
+      "execution_cycles": 1368
+    },
+    {
+      "name": "node_linear",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 1,
+      "execution_cycles": 619
+    },
+    {
+      "name": "Output",
+      "type": "Output",
+      "compute_unit": "NPU",
+      "execution_time": 1,
+      "execution_cycles": 613
+    },
+    {
+      "name": "logits_DequantizeLinear",
+      "type": "DequantizeLinear",
+      "compute_unit": "CPU",
+      "execution_time": 23,
+      "execution_cycles": 0
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "execution_summary": {
+    "estimated_inference_time": 258,
+    "estimated_inference_peak_memory": 96292864,
+    "first_load_time": 104406,
+    "first_load_peak_memory": 98172928,
+    "warm_load_time": 12806,
+    "warm_load_peak_memory": 84897792,
+    "compile_time": 0,
+    "compile_peak_memory": 0,
+    "compile_memory_increase_range": [
+      0,
+      0
+    ],
+    "compile_memory_peak_range": [
+      0,
+      0
+    ],
+    "first_load_memory_increase_range": [
+      4425696,
+      10401792
+    ],
+    "first_load_memory_peak_range": [
+      0,
+      5976096
+    ],
+    "warm_load_memory_increase_range": [
+      0,
+      0
+    ],
+    "warm_load_memory_peak_range": [
+      0,
+      9844000
+    ],
+    "inference_memory_increase_range": [
+      0,
+      764064
+    ],
+    "inference_memory_peak_range": [
+      61440,
+      8734176
+    ],
+    "all_compile_times": [],
+    "all_first_load_times": [
+      104406
+    ],
+    "all_warm_load_times": [
+      12806
+    ],
+    "all_inference_times": [
+      35821,
+      550,
+      413,
+      713,
+      3696,
+      549,
+      292,
+      276,
+      266,
+      263,
+      595,
+      1055,
+      628,
+      519,
+      611,
+      302,
+      268,
+      1092,
+      1090,
+      709,
+      289,
+      280,
+      264,
+      264,
+      262,
+      354,
+      433,
+      372,
+      2049,
+      427,
+      426,
+      647,
+      408,
+      436,
+      268,
+      262,
+      260,
+      260,
+      260,
+      260,
+      260,
+      259,
+      260,
+      258,
+      261,
+      259,
+      258,
+      3095,
+      317,
+      292,
+      262,
+      258,
+      521,
+      270,
+      272,
+      477,
+      341,
+      286,
+      270,
+      261,
+      262,
+      260,
+      259,
+      259,
+      259,
+      421,
+      266,
+      262,
+      337,
+      259,
+      259,
+      260,
+      260,
+      366,
+      266,
+      285,
+      260,
+      261,
+      329,
+      496,
+      267,
+      285,
+      262,
+      280,
+      301,
+      262,
+      261,
+      262,
+      260,
+      258,
+      259,
+      399,
+      390,
+      264,
+      263,
+      286,
+      455,
+      357,
+      265,
+      262
+    ]
+  },
+  "execution_detail": [
+    {
+      "name": "node_Conv_43",
+      "type": "FusedConv",
+      "compute_unit": "CPU",
+      "execution_time": 75,
+      "execution_cycles": 0
+    },
+    {
+      "name": "node_Conv_44",
+      "type": "FusedConv",
+      "compute_unit": "CPU",
+      "execution_time": 427,
+      "execution_cycles": 0
+    },
+    {
+      "name": "node_max_pool2d",
+      "type": "MaxPool",
+      "compute_unit": "CPU",
+      "execution_time": 36,
+      "execution_cycles": 0
+    },
+    {
+      "name": "node_Conv_45",
+      "type": "FusedConv",
+      "compute_unit": "CPU",
+      "execution_time": 122,
+      "execution_cycles": 0
+    },
+    {
+      "name": "node_Conv_46",
+      "type": "FusedConv",
+      "compute_unit": "CPU",
+      "execution_time": 221,
+      "execution_cycles": 0
+    },
+    {
+      "name": "node_max_pool2d_1",
+      "type": "MaxPool",
+      "compute_unit": "CPU",
+      "execution_time": 22,
+      "execution_cycles": 0
+    },
+    {
+      "name": "node_Conv_47",
+      "type": "FusedConv",
+      "compute_unit": "CPU",
+      "execution_time": 110,
+      "execution_cycles": 0
+    },
+    {
+      "name": "node_Conv_48",
+      "type": "FusedConv",
+      "compute_unit": "CPU",
+      "execution_time": 188,
+      "execution_cycles": 0
+    },
+    {
+      "name": "node_max_pool2d_2",
+      "type": "MaxPool",
+      "compute_unit": "CPU",
+      "execution_time": 20,
+      "execution_cycles": 0
+    },
+    {
+      "name": "node_Reshape_51",
+      "type": "Reshape",
+      "compute_unit": "CPU",
+      "execution_time": 14,
+      "execution_cycles": 0
+    },
+    {
+      "name": "fused node_linear",
+      "type": "FusedGemm",
+      "compute_unit": "CPU",
+      "execution_time": 59,
+      "execution_cycles": 0
+    },
+    {
+      "name": "node_linear_1",
+      "type": "Gemm",
+      "compute_unit": "CPU",
+      "execution_time": 17,
+      "execution_cycles": 0
+    }
+  ]
+}
