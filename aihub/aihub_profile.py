@@ -17,6 +17,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+import onnx
 import qai_hub as hub
 
 
@@ -24,6 +25,16 @@ def fix_batch_to_one(src: str, dst: str):
     """The device runtimes want fixed input shapes; our ONNX files have a dynamic batch dimension."""
     subprocess.run([sys.executable, "-m", "onnxruntime.tools.make_dynamic_shape_fixed",
                     "--dim_param", "batch", "--dim_value", "1", src, dst], check=True)
+
+    # Shape inference also wrote the graph's input/output tensors into value_info. ONNX Runtime ignores
+    # the duplicate, but Qualcomm's QNN compiler rejects it ("occur in value_info but also in model IO").
+    model = onnx.load(dst)
+    io_names = {t.name for t in list(model.graph.input) + list(model.graph.output)}
+    keep = [v for v in model.graph.value_info if v.name not in io_names]
+    del model.graph.value_info[:]
+    model.graph.value_info.extend(keep)
+    onnx.checker.check_model(model)
+    onnx.save(model, dst)
 
 
 def summarize(profile: dict) -> dict:
@@ -59,7 +70,7 @@ def main():
     out_dir = Path("results/aihub")
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    fp32_fixed, int8_fixed = str(out_dir / "fp32_b1.onnx"), str(out_dir / "int8_b1.onnx")
+    fp32_fixed, int8_fixed = str(out_dir / "fp32_static.onnx"), str(out_dir / "int8_static.onnx")
     fix_batch_to_one(args.fp32, fp32_fixed)
     fix_batch_to_one(args.int8, int8_fixed)
 

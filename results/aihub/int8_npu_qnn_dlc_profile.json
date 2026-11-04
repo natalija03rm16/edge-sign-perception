@@ -1,0 +1,274 @@
+{
+  "execution_summary": {
+    "estimated_inference_time": 219,
+    "estimated_inference_peak_memory": 96428032,
+    "first_load_time": 1128777,
+    "first_load_peak_memory": 99627008,
+    "warm_load_time": 383205,
+    "warm_load_peak_memory": 92475392,
+    "compile_time": 0,
+    "compile_peak_memory": 0,
+    "compile_memory_increase_range": [
+      0,
+      0
+    ],
+    "compile_memory_peak_range": [
+      0,
+      0
+    ],
+    "first_load_memory_increase_range": [
+      0,
+      0
+    ],
+    "first_load_memory_peak_range": [
+      614400,
+      6520240
+    ],
+    "warm_load_memory_increase_range": [
+      0,
+      1749296
+    ],
+    "warm_load_memory_peak_range": [
+      696320,
+      25868128
+    ],
+    "inference_memory_increase_range": [
+      0,
+      12368
+    ],
+    "inference_memory_peak_range": [
+      12288,
+      23409760
+    ],
+    "all_compile_times": [],
+    "all_first_load_times": [
+      1128777
+    ],
+    "all_warm_load_times": [
+      383205
+    ],
+    "all_inference_times": [
+      1303,
+      306,
+      243,
+      250,
+      272,
+      240,
+      240,
+      254,
+      316,
+      250,
+      261,
+      360,
+      288,
+      241,
+      227,
+      233,
+      243,
+      223,
+      231,
+      229,
+      236,
+      261,
+      234,
+      251,
+      234,
+      272,
+      244,
+      236,
+      231,
+      230,
+      297,
+      280,
+      242,
+      235,
+      235,
+      225,
+      229,
+      310,
+      241,
+      256,
+      258,
+      264,
+      250,
+      277,
+      283,
+      256,
+      252,
+      243,
+      272,
+      244,
+      237,
+      269,
+      320,
+      256,
+      264,
+      250,
+      255,
+      258,
+      237,
+      235,
+      219,
+      221,
+      240,
+      238,
+      238,
+      219,
+      224,
+      231,
+      220,
+      304,
+      238,
+      244,
+      235,
+      229,
+      226,
+      245,
+      253,
+      291,
+      242,
+      239,
+      243,
+      346,
+      280,
+      465,
+      279,
+      285,
+      265,
+      278,
+      249,
+      236,
+      281,
+      422,
+      240,
+      238,
+      234,
+      227,
+      236,
+      234,
+      235,
+      243
+    ]
+  },
+  "execution_detail": [
+    {
+      "name": "Input",
+      "type": "Input",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 594
+    },
+    {
+      "name": "QNN_DATATYPE_FLOAT_32_converted_input_QNN_DATATYPE_UFIXED_POINT_8",
+      "type": "QNN",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 2813
+    },
+    {
+      "name": "input_0231",
+      "type": "input",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 4921
+    },
+    {
+      "name": "node_Conv_43",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 2634
+    },
+    {
+      "name": "node_Conv_44",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 1337
+    },
+    {
+      "name": "node_max_pool2d",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 5697
+    },
+    {
+      "name": "node_Conv_45",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 728
+    },
+    {
+      "name": "node_Conv_46",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 1237
+    },
+    {
+      "name": "node_max_pool2d_1",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 500
+    },
+    {
+      "name": "node_Conv_47",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 550
+    },
+    {
+      "name": "node_Conv_48",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 587
+    },
+    {
+      "name": "node_max_pool2d_2",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 510
+    },
+    {
+      "name": "max_pool2d_2_DequantizeLinear_Output_0123",
+      "type": "max",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 2637
+    },
+    {
+      "name": "node_linear",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 19406
+    },
+    {
+      "name": "node_linear_1",
+      "type": "node",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 1392
+    },
+    {
+      "name": "QNN_DATATYPE_UFIXED_POINT_8_converted_output_0_QNN_DATATYPE_FLOAT_32",
+      "type": "QNN",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 0
+    },
+    {
+      "name": "Output",
+      "type": "Output",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 1449
+    }
+  ]
+}
