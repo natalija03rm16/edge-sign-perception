@@ -1,0 +1,16 @@
+{
+  "threads": 1,
+  "test_images": 12630,
+  "fp32": {
+    "accuracy_pct": 97.94,
+    "size_mb": 0.869,
+    "latency_p50_ms": 0.181,
+    "latency_p95_ms": 0.252
+  },
+  "int8": {
+    "accuracy_pct": 97.89,
+    "size_mb": 0.248,
+    "latency_p50_ms": 0.1047,
+    "latency_p95_ms": 0.1189
+  }
+}
