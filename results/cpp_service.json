@@ -1,0 +1,23 @@
+{
+  "accuracy_pct": 97.90182106096596,
+  "end_to_end": {
+    "p50_ms": 0.378985,
+    "p95_ms": 0.65709485,
+    "p99_ms": 0.9384275499999999
+  },
+  "images": 12630,
+  "inference": {
+    "p50_ms": 0.107067,
+    "p95_ms": 0.12991830000000001,
+    "p99_ms": 0.13494261999999987
+  },
+  "model": "models/model_int8.onnx",
+  "ort_intra_op_threads": 1,
+  "preprocess": {
+    "p50_ms": 0.096745,
+    "p95_ms": 0.38412275,
+    "p99_ms": 0.7112168199999993
+  },
+  "queue_capacity": 4,
+  "throughput_fps": 6796.171391321522
+}

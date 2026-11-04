@@ -3,3 +3,5 @@ __pycache__/
 *.pt
 third_party/
 build/
+third_party/
+build/

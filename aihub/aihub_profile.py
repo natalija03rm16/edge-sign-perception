@@ -8,7 +8,7 @@ Runs three jobs on the device and waits for them (usually a few minutes each):
     2. INT8 ONNX through ONNX Runtime's QNN EP       NPU via ONNX Runtime
     3. INT8 compiled to a QNN DLC                    Qualcomm's native QNN format (skip with --no-qnn-native)
 
-Writes results/day1_aihub.json and the full per-layer profiles to results/aihub/.
+Writes results/aihub.json and the full per-layer profiles to results/aihub/.
 """
 
 import argparse
@@ -115,9 +115,9 @@ def main():
         print(f"{name:22} {r['latency_ms']:8.3f} ms   peak {r['peak_memory_mb']} MB   "
               f"layers {r['layers_per_compute_unit']}")
 
-    with open("results/day1_aihub.json", "w") as fh:
+    with open("results/aihub.json", "w") as fh:
         json.dump(results, fh, indent=2)
-    print("\nSaved results/day1_aihub.json and per-layer profiles in results/aihub/")
+    print("\nSaved results/aihub.json and per-layer profiles in results/aihub/")
 
 
 if __name__ == "__main__":

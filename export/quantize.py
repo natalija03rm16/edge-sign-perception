@@ -1,10 +1,11 @@
-"""
+"""Quantize the ONNX model to INT8 and compare it with FP32.
+
 Usage (from the repository root):
     python export/quantize.py
 
 Reads  models/model_fp32.onnx
 Writes models/model_int8.onnx   (QDQ format: the format Qualcomm's NPU tooling expects)
-       results/day1_python.json (accuracy, size and latency of both models)
+       results/python_cpu.json (accuracy, size and latency of both models)
 
 Static quantization = weights AND activations become 8-bit integers. To choose how real numbers map to
 integers for each activation, the model is first run on a few hundred real images (calibration) and the
@@ -118,9 +119,9 @@ def main():
           f"accuracy change {q['accuracy_pct'] - f['accuracy_pct']:+.2f} points")
 
     Path("results").mkdir(exist_ok=True)
-    with open("results/day1_python.json", "w") as fh:
+    with open("results/python_cpu.json", "w") as fh:
         json.dump({"threads": args.threads, "test_images": len(test_set), **results}, fh, indent=2)
-    print("Saved results/day1_python.json")
+    print("Saved results/python_cpu.json")
 
 
 if __name__ == "__main__":

@@ -1,4 +1,5 @@
-"""
+"""Convert the trained PyTorch model to ONNX and check that both give the same answers.
+
 Usage (from the repository root):
     python export/export_onnx.py
 
@@ -15,7 +16,7 @@ import onnxruntime as ort
 import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "training"))
-import train  # noqa: E402  (SmallCNN, load_data and constants from Day 1)
+import train  # noqa: E402  (SmallCNN, load_data and constants)
 
 
 def main():
